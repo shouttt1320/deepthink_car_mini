@@ -1,0 +1,16 @@
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Temporary & Cache directories
+.pytest_cache/
+.vscode/
+.idea/
+
+# Large Model files (Optional: Github 100MB limit)
+# *.h5
+
+# OS specific files
+.DS_Store
+Thumbs.db
